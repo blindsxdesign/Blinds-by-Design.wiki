@@ -1,0 +1,3 @@
+![alt](https://www.blindsxdesign.com/wp-content/uploads/2020/07/woven-20.jpg)
+
+Upgrade your space with [_**Blackout Roller Shades in Long Beach**_](https://www.blindsxdesign.com/service-areas/los-angeles-county-ca/long-beach/shades-installation/), designed to block out light for maximum privacy and comfort. Ideal for bedrooms and media rooms, they offer a sleek look, smooth operation, and improved energy efficiency.  
