@@ -4,7 +4,7 @@ Well, [_**Up-Down Honeycomb Shades in Los Angeles**_](https://www.blindsxdesign.
 
 Let's find out, or get a [_**Free Consultation**_](https://www.blindsxdesign.com/#getquote) to discuss the best option for your space!
 
-### An Overview
+**An Overview**
 
 The higher initial price of honeycomb blinds can be the reason for your hesitation. You may wonder whether it is even worth the money?
 
