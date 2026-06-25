@@ -20,7 +20,7 @@ Window Up Down Honeycomb Shades in Los Angeles are a perfect example where you c
 
 High energy bills from inefficient insulation are a common problem for any household. Naturally, the HVAC system works harder, and you are wasting money. The unique design of honeycomb blinds is a powerful solution as it can trap a layer of air within the cellular pockets and acts as a powerful insulator, dramatically reducing heat transfer through the window. In addition, it can also cut energy costs by 40%.
 
-The science behind the insulation technique is simple and effective. A standard double-pane window comes with an R-value of 2.0. A high-performance, double-cell honeycomb can add an R-value of 3.5. It helps to improve the window’s ability to resist the changing temperature. In summer, it resists the hot outdoor air from getting in, and in winter, it keeps the heat intact. Overall, it helps to reduce how hard the furnace has to work, and you use less energy and save real money. To find the right solution for your home, [**Book an Appointment**](tel:+1-562-299-8743) with our team.
+The science behind the insulation technique is simple and effective. A standard double-pane window comes with an R-value of 2.0. A high-performance, double-cell honeycomb can add an R-value of 3.5. It helps to improve the window’s ability to resist the changing temperature. In summer, it resists the hot outdoor air from getting in, and in winter, it keeps the heat intact. Overall, it helps to reduce how hard the furnace has to work, and you use less energy and save real money. To find the right solution for your home, Book an Appointment with our team.
 
 ![alt](https://miro.medium.com/v2/resize:fit:720/format:webp/0*UQ5z6CaGV6vSxUXh)
 
