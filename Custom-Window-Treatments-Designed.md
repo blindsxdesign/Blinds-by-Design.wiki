@@ -1,0 +1,3 @@
+![alt](https://www.blindsxdesign.com/wp-content/uploads/2026/04/Motorized_09.jpg)
+
+Looking for premium Los Angeles Custom Blinds that perfectly match your style, improve privacy, and elevate the look of your home? At Blinds by Design, we help homeowners create beautiful, functional living spaces with expertly crafted [_**Custom Window Treatments Designed**_](https://www.blindsxdesign.com/blog/los-angeles-custom-blinds/) specifically for their windows. 
