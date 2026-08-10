@@ -1,6 +1,6 @@
 Orange County homeowners understand the value of having a nice-looking and efficient place to live. A single change that gives good results is putting in [_**Blackout Shades in Orange County**_](https://www.blindsxdesign.com/service-areas/orange-county-ca/window-shades/). If you want better sleep, privacy, or more energy savings, blackout shades are a good way to improve any home. They not only make your inside look better but also help keep your home safe from the strong sun in the area.
 
-![alt](https://lh3.googleusercontent.com/sitesv/AG8ngQUBi1WwuoSJRu7QGbmP6uRnTRSWaej8z88C0TaAeTQxg1b1ttYIzAoObCo4vBsiXNehvEbL4nLr1Mq1MTLM-oeMCKiqrCckxUUSMnMn7Slt175Qx3XH60g9IyA4IyW7QQhrDGABYGTmCTbap5GfXSov5XH6FbV7irRn8U1SWMc3Ohstd5gVr28Bmkf01jQ=w1280)
+![alt](https://public-files.gumroad.com/ppvgzq0sfamszhlrjn4npsdzlrbm)
 
 **Improve Sleep Quality**
 
@@ -14,7 +14,7 @@ Orange County has sunny days all year long, which can make the inside of your ho
 
 Being in the sun for a long time can make wood floors, furniture, paintings and seats get lighter over time. Good blackout shades in Orange County stop the sun from fading your inside things, looking nice and lasting longer. At the same time, they offer good privacy by keeping people outside from looking in. This makes them a great choice for bedrooms, living rooms and windows that face the street. For people who want both safety and privacy, blackout shades in Orange County are a choice. [_**Contact**_](https://www.blindsxdesign.com/contact/) our team to find the right blackout shades for your home.
 
-![alt](https://lh3.googleusercontent.com/sitesv/AG8ngQXwRPclbZH2ChxyqUzFj0IKn-ZPiLonuxaAQWgbqjXBORe4dEljB0FiXkhlkZd2d4qn4-u8_GdHI7Duf0W1hP1KUCCgy9K0WDoo0YTdTlWjQiDzbbYIJjbzuAdtS2cliowgaddzlX7Mr76svStbjf3e4PgPNndVCwHhlsKJSbVYcLg433JHyLmzffXD_9NnI1Yo1O_cnd8L2ZNY_XSKjLGuqVMjvpgu6P6RzwICDlc=w1280)
+![alt](https://public-files.gumroad.com/upzzgxpqhrofn9lc2eitu7zlozw5)
 
 **Reduce Glare for Better Comfort**
 
