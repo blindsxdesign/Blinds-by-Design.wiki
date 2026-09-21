@@ -1,4 +1,4 @@
-Window treatments play a role in defining the comfort, privacy and overall style of a home. For homeowners seeking a timeless yet versatile option, [_**Roman shades in Orange County**_](https://www.blindsxdesign.com/service-areas/orange-county-ca/window-shades/) offer a solution that complements everything from coastal-inspired interiors to modern and traditional spaces. Their soft folds, customizable fabrics and practical functionality make them a popular choice for creating inviting rooms.
+Window treatments play a role in defining the comfort, privacy and overall style of a home. For homeowners seeking a timeless yet versatile option, [_**Roman Shades in Orange County**_](https://www.blindsxdesign.com/service-areas/orange-county-ca/window-shades/) offer a solution that complements everything from coastal-inspired interiors to modern and traditional spaces. Their soft folds, customizable fabrics and practical functionality make them a popular choice for creating inviting rooms.
 
 ![alt](https://assets.sutori.com/user-uploads/image/dbb54203-28a0-40a1-ad06-93fda843cfb0/imgi_2_Window_01.jpeg)
 
