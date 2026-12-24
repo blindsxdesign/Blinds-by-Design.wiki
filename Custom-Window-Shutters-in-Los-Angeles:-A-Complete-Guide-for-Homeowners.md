@@ -112,7 +112,7 @@ Many homeowners start with one room and later add shutters elsewhere. Thinking a
 
 If you are considering shutters, booking a consultation is the easiest first step. Blinds by Design can be reached at _**(562) 299-8743**_ or through the [_**Contact Us**_](https://www.blindsxdesign.com/contact/) on its website to arrange a free in-home consultation.
 
-[**Frequently Asked Questions**](https://www.blindsxdesign.com/faqs/)
+[_**Frequently Asked Questions**_](https://www.blindsxdesign.com/faqs/)
 
 **1. Are Shutters a Good Choice for Hot Climates?**
 
